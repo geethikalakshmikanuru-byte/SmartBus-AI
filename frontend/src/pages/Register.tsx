@@ -80,7 +80,7 @@ function Register() {
   }
 
   return (
-    <section className="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg sm:p-8">
+    <section className="my-2 rounded-2xl border border-gray-100 bg-white p-5 shadow-lg sm:p-7">
       <div className="mb-6 flex justify-end">
         <LanguageSelector />
       </div>
@@ -99,7 +99,7 @@ function Register() {
         </p>
       </div>
 
-      <form onSubmit={handleSubmit} className="space-y-4">
+      <form onSubmit={handleSubmit} className="space-y-3">
         <div>
           <label htmlFor="fullName" className="mb-2 block text-sm font-semibold text-gray-700">
             Full Name
