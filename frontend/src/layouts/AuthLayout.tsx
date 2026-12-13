@@ -32,7 +32,7 @@ function AuthLayout() {
       </header>
 
       {/* Main Login Area */}
-      <main className="relative z-10 flex flex-1 items-center justify-start px-5 py-6 sm:px-10 sm:py-8 lg:px-16">
+      <main className="relative z-10 flex flex-1 items-start justify-start overflow-y-auto px-5 py-6 sm:px-10 sm:py-8 lg:px-16">
         <div className="my-auto w-full max-w-md">
           <Outlet />
         </div>

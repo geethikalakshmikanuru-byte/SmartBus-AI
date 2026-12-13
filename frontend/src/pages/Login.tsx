@@ -52,7 +52,7 @@ function Login() {
   }
 
   return (
-    <section className="rounded-2xl border border-gray-100 bg-white p-6 shadow-lg sm:p-8">
+    <section className="my-2 w-full rounded-2xl border border-gray-100 bg-white p-6 shadow-lg sm:p-8">
       <div className="mb-6 flex justify-end">
         <LanguageSelector />
       </div>
